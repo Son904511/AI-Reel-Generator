@@ -1,0 +1,1 @@
+ffmpeg -f conc* -safe e -i input .txt -i static/songs/l .mp3 -Vf " scale-leu : 192e : , pad—leu : 192e : (ow- iw) 12 : (oh - ih) /2 : black" Iibx264 -c: a aac -shortest -r 3e -pix_fmt yuv420p output_ree1_with_audio.mp4
